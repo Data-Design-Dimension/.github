@@ -1,6 +1,6 @@
 ## About
 
-Data Design Dimension—DADEDA—is an independent creative technology, design, and communications studio. It's also an ethos, a personal commitment to work that suits the technologist and creative in me, principal, Kathryn Hurchla. Work with me and occasional partners through an LLC structure on passion projects and expanding important discourse through publishing and speaker engagements.
+Data Design Dimension—DADEDA—is an independent creative technology, design, and communications studio. It's also an ethos, a personal commitment to work that suits the technologist and creative in me, principal, Kathryn Hurchla. Work with me and occasional partners on passion projects and expanding important discourse through publishing and speaker engagements.
 
 ### Guidance for getting help in the organization
 Considering contracts and collaborations. Message Kathy at [kathryn@dadeda.design](mailto:kathryn@dadeda.design) or on LinkedIn. Issues are open on relevant repositories. There's no organization-dedicated discussion forum now, but Kathy's active here and there in other groups.
